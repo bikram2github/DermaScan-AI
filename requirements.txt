@@ -1,0 +1,7 @@
+streamlit
+numpy
+pillow
+tensorflow==2.15
+langchain-core
+langchain-groq
+
